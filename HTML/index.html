@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
+    <title>Documento aura</title>
+    <meta
+      name="description"
+      content="Questo è un documento di esempio per mostrare come creare una pagina HTML."
+    />
+  </head>
+  <body style="background-color: lightgray; font-size: 20px">
+    <nav>
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/chi-siamo.html">Chi siamo</a></li>
+    </nav>
+    <form action="registrazione.php" method="post" enctype="multipart/form-data">
+      <input type="text" name="cognome" placeholder="Cognome" required />
+      <input type="password" name="password"
+    placeholder="Password" />
+    <input type="email" name="email" placeholder="Email" />
+    <input type="tel" name="telefono"
+    placeholder="+39 123 456 7890" />
+    <input type="url" name="sito_web" placeholder="https://www.example.com" />
+    <input type="number" name="eta" placeholder="Età" min="0" max="120" step="1" />
+    <input type="date" name="data di nascita" placeholder="Data di nascita" min="1950-01-01" max="2024-12-31" />
+    <input type="time" name="orario" placeholder="Orario" min="00:00" max="23:59" />
+    <input type="datetime-local" name="data e ora" placeholder="Data e ora" min="2024-01-01T00:00" max="2024-12-31T23:59" />
+      <input type="search" name="ricerca" placeholder="Cerca nel sito..." />
+      <input type="color" name="colore" value="#ff0000" />
+      <input type="range" name="intervallo" min="0" max="100" value="50" />
+      <input type="file" name="file[]" multiple accept=".jpg,.jpeg,.png,.gif" />
+      <button type="submit">Invia</button>
+      <fieldset>
+        <legend>Informazioni di contatto</legend>
+        <label for="città[]"> Città </label>
+        <select name="città[]" id="città" multiple size = 2>
+          <optgroup label="Italia">
+            <option value="roma">Roma</option>
+        <option value="milano">Milano</option>
+        <option value="napoli">Napoli</option>
+      </optgroup>
+      <optgroup label="Estero">
+        <option value="parigi">Parigi</option>
+        <option value="londra">Londra</option>
+        <option value="newyork">New York</option>
+    </select>
+  </fieldset>
+    </form>
+  </body>
+</html>

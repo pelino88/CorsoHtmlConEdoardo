@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <author>Matteo </author>
+    <title>Form di Registrazione</title>
+  </head>
+  <body>
+    <nav>
+      <ol>
+        <li><a href="index.html"> HomePage </a></li>
+        <li><a href="articoloSidebar.html"> Articolo </a></li>
+      </ol>
+      <main>
+        <header align="center">Form di registrazione</header>
+
+        <form>
+          <input
+            type="text"
+            name="nome"
+            placeholder="inserisci nome"
+            required
+          />
+          <input
+            type="datetime-local"
+            name="dataDiNascita"
+            placeholder="inserisci la tua data di nascita"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="example@gmail.com"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="inserisci la tua password"
+            required
+          />
+          <input type="tel" name="telefono" placeholder="+39 123 456 789" />
+          <input
+            type="url"
+            name="canzonePreferita"
+            placeholder="inserisci il link della tua canzone preferita"
+          />
+          <input
+            type="color"
+            name="colorePreferito"
+            placeholder="inserisci il tuo colore preferito"
+          />
+          <input
+            type="range"
+            name="eta"
+            placeholder="inserisci la tua eta"
+            min="1"
+            max="120"
+          />
+          <input
+            type="number"
+            name="numeroPreferito"
+            placeholder="1"
+            min="1"
+            max="100"
+          />
+          <input type="search" name="ricerca" placeholder="cerca qualcosa" />
+          <input
+            type="checkbox"
+            name="interessi per la musica?"
+            value="musica"
+          />
+          musica
+          <label for="Maschio"> Maschio</label>
+          <input type="radio" name="genere" value="Maschio" id="Maschio" />
+          <label for="Femmina"> Femmina</label>
+          <input type="radio" name="genere" value="Femmina" id="Femmina" />
+          <input type="submit" value="invia form di registrazione" />
+        </form>
+      </main>
+    </nav>
+  </body>
+</html>
