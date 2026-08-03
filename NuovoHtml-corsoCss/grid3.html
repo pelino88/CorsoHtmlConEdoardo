@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .grid-container {
+            display: grid;
+            gap: 20px; 
+            background: white;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            border-radius: 5px;
+            padding: 20px;
+            margin: 0 auto;
+            max-width: 1200px;
+
+        }
+        .grid-item {
+            background-color: blue;
+            display: flex;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-align: center;
+            min-height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <section class="grid-container">
+        <div class="grid-item">Card 1</div>
+        <div class="grid-item">Card 2</div>
+        <div class="grid-item">Card 3</div>
+        <div class="grid-item">Card 4</div>
+        <div class="grid-item">Card 5</div>
+        <div class="grid-item">Card 6</div>
+        <div class="grid-item">Card 7</div>
+        <div class="grid-item">Card 8</div>
+        
+    </section>
+    
+</body>
+</html>

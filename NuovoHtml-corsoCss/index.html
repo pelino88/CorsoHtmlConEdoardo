@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    div {
+      height: 80px;
+      width: 80px;
+      border-radius: 3px;
+      position: relative;
+      
+    }
+
+     .online-badge {
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      position: absolute;
+      background-color: green;
+      bottom: 0;
+      right: 0;
+      transition: background-color 0.3s ease-in
+      
+    }
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      transition: transform 0.3s ease-in;
+    }
+    img:hover{
+      transform: scale(1.2);
+    }
+
+    .online-badge:hover{
+      transform: scale(1.5);
+      background-color: red;
+      
+    }
+
+  </style>
+</head>
+<body>
+  <div>
+    <img src="/assets/immagini/telecamera.jpg" alt="Telecamera">
+    <div class="online-badge"></div>
+    
+  </div>
+
+</body>
+</html>
